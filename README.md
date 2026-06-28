@@ -74,10 +74,10 @@ jupyter notebook covid19_analysis.ipynb
 
 ## 👤 Author
 
-**Your Name**  
+**Satendra Verma**  
 Aspiring Data Analyst | Python • SQL • Data Visualization  
-📧 your.email@gmail.com  
-🔗 [LinkedIn Profile](https://linkedin.com/in/yourprofile)
+📧 satendraverma6699@gmail.com  
+
 
 ---
 
